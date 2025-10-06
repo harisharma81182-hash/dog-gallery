@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            height: 1000px;
+            width: 1000px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            /* padding:5px; */
+            align-content: center;
+            justify-content: center;
+            align-items: center;
+            /* background-color: skyblue; */
+            border-radius: 20%;
+        }
+
+        img {
+            border-radius: 10%;
+        }
+
+        @media(max-width:1024px) {
+            .container {
+                margin: 20px;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 5px;
+                width: 700px;
+                /* flex-wrap: wrap; */
+            }
+
+            h1 {
+                text-align: center;
+                display: block;
+            }
+        }
+
+        @media(max-width:500px) {
+            .container {
+                margin: 50px;
+                padding: 20px;
+                grid-template-columns: 1fr;
+                gap: 2px;
+            }
+
+            img {
+                width: 250px;
+                height: 250px;
+            }
+
+            h1 {
+                text-align: center;
+                display: block;
+            }
+        }
+
+        h1 {
+            text-align: center;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Dog gallery</h1>
+    <div class="container">
+        <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?_gl=1*5krno3*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjU5ODIkajU1JGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg?_gl=1*1ihsggm*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjYwNDIkajU5JGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/58997/pexels-photo-58997.jpeg?_gl=1*ljebzj*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjYwODIkajE5JGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/733416/pexels-photo-733416.jpeg?_gl=1*1t8wy1z*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjYxMzAkajU2JGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/2623968/pexels-photo-2623968.jpeg?_gl=1*1snz47s*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjYxNjckajE5JGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/612813/pexels-photo-612813.jpeg?_gl=1*u9ge4w*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjYyMTAkajU5JGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/544269/pexels-photo-544269.jpeg?_gl=1*s0hvic*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjYyNDkkajIwJGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/3361723/pexels-photo-3361723.jpeg?_gl=1*h7m2gu*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjYzNjMkajM4JGwwJGgw"
+            alt="" width="300px" height="300px">
+        <img src="https://images.pexels.com/photos/257577/pexels-photo-257577.jpeg?_gl=1*1x8nyiy*_ga*MjA0MzE4MzczLjE3NTg2MjU5Nzg.*_ga_8JE65Q40S6*czE3NTg2MjU5NzckbzEkZzEkdDE3NTg2MjY0NjckajU5JGwwJGgw"
+            alt="" width="300px" height="300px">
+    </div>
+</body>
+
+</html>
